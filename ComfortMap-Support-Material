@@ -1,0 +1,143 @@
+ComfortMap – Multi‑Agent Sensory Intelligence System
+Author: Zachary Solis
+Tools Used: Microsoft Copilot Studio (3 Agents)
+Contact: zacharysolis239@gmail.com
+
+Overview
+ComfortMap is a 3‑agent AI system designed to analyze real‑world environments and generate structured comfort intelligence for sensory‑sensitive and neurodivergent individuals.
+
+The system evaluates:
+
+sensory load
+
+noise
+
+lighting
+
+smells
+
+crowding
+
+accessibility
+
+environmental triggers
+
+It then converts this into actionable, user‑friendly insights.
+
+Agent Architecture
+Agent 1 — Comfort Environment Agent
+Extracts raw sensory‑relevant data from any location.
+Outputs 5 structured sections:
+
+Environment Overview
+
+Sensory Factors
+
+Navigation Flow
+
+Accessibility Notes
+
+Raw Data Extracted
+
+Agent 2 — Comfort Intelligence Agent
+Transforms raw data into analytical intelligence.
+Outputs 6 structured sections:
+
+Comfort Scores
+
+Key Insights
+
+Sensory Risks
+
+Best Times to Visit
+
+Recommendations
+
+Raw Intelligence Extracted
+
+Agent 3 — Comfort UX Agent
+Converts intelligence into clean, user‑friendly summaries.
+Outputs 6 UX‑ready sections:
+
+Quick Summary
+
+Comfort Breakdown
+
+Sensory Highlights
+
+Visit Tips
+
+Best Time to Go
+
+Raw UX Notes
+
+User Input
+   ↓
+[Agent 1: Environment Scan]
+   ↓
+[Agent 2: Intelligence Engine]
+   ↓
+[Agent 3: UX Formatter]
+   ↓
+User‑Friendly Output
+
+
+Key Features
+Three specialized agents with strict, deterministic output formats
+
+Fully structured pipeline from raw scan → intelligence → UX summary
+
+No external tools, browsing, or citations
+
+Predictable, repeatable outputs for any location
+
+Designed for accessibility and sensory‑sensitive use cases
+
+Built entirely in Microsoft Copilot Studio
+
+Future Improvements
+Mobile App Integration — map‑based comfort summaries
+
+User Profiles — personalized sensory thresholds
+
+Location History — track comfort trends over time
+
+Crowd‑Sourced Data — real‑time sensory feedback
+
+Multi‑Language Support — broader accessibility
+
+API Layer — external apps can request comfort intelligence
+
+Screenshots Included
+Screenshots show:
+
+All three agents in Copilot Studio
+
+Environment Agent test output
+
+Intelligence Agent test output
+
+UX Agent test output
+
+Full pipeline demonstration
+
+(Place these in /screenshots folder.)
+
+Tags
+multi-agent
+
+copilot-studio
+
+accessibility
+
+ai-pipeline
+
+sensory-analysis
+
+ux-design
+
+microsoft-365-copilot
+
+Author
+Zachary Solis  
+Cloud • AI • Multi‑Agent Systems • Accessibility‑Focused Design
