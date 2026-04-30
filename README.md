@@ -51,3 +51,67 @@ Converts intelligence into clean, user‑friendly summaries.
 
 ## Pipeline Flow
 
+User Input
+↓
+[Agent 1: Environment Scan]
+↓
+[Agent 2: Intelligence Engine]
+↓
+[Agent 3: UX Formatter]
+↓
+UX‑Ready Comfort Summary
+
+
+---
+
+## Screenshots
+
+Screenshots included in `/screenshots`:
+- Agents list (all 3 agents ready)
+- Environment Agent test
+- Intelligence Agent test
+- UX Agent test
+- Pipeline demonstration
+
+---
+
+## Why This Project Matters
+
+ComfortMap supports sensory‑sensitive and neurodivergent individuals by providing predictable, structured comfort insights before visiting public spaces. It demonstrates how multi‑agent AI can improve accessibility and user experience.
+
+---
+
+## Key Features
+
+- Three specialized agents with strict output formats  
+- Fully structured pipeline  
+- No external tools or browsing  
+- Predictable, repeatable outputs  
+- Accessibility‑focused design  
+
+---
+
+## Future Improvements
+
+- Mobile app integration  
+- User sensory profiles  
+- Real‑time crowd‑sourced data  
+- Multi‑language support  
+- API layer for external apps  
+
+---
+
+## Author
+
+**Zachary Solis**  
+Cloud • AI • Multi‑Agent Systems • Accessibility‑Focused Design  
+
+## Tags
+
+- multi-agent  
+- copilot-studio  
+- accessibility  
+- ai-pipeline  
+- sensory-analysis  
+- ux-design  
+- microsoft-365-copilot
